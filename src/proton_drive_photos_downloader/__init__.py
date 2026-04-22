@@ -17,6 +17,7 @@ from .pipeline import (
     zip_filename,
 )
 from .progress import append_progress_row, load_completed_months
+from .unzip_cli import UnzipPaths, build_unzip_paths, discover_zip_files, extract_zip
 
 
 __all__ = [
@@ -29,11 +30,15 @@ __all__ = [
     "TimeoutConfig",
     "append_progress_row",
     "build_runtime_paths",
+    "build_unzip_paths",
+    "discover_zip_files",
     "find_new_completed_zip",
+    "extract_zip",
     "format_fast_scroll_label",
     "get_download_snapshot",
     "load_completed_months",
     "main",
     "parse_month_label",
+    "UnzipPaths",
     "zip_filename",
 ]

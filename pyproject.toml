@@ -7,7 +7,7 @@ name = "proton-drive-photos-downloader"
 version = "0.1.0"
 description = "Bulk month-by-month downloader for Proton Drive Photos via Selenium."
 readme = "README.md"
-license = { text = "MIT" }
+license = "MIT"
 requires-python = ">=3.10"
 dependencies = [
     "selenium",
@@ -25,6 +25,7 @@ classifiers = [
 
 [project.scripts]
 proton-photos-downloader = "proton_drive_photos_downloader.cli:main"
+proton-photos-unzip = "proton_drive_photos_downloader.unzip_cli:main"
 
 [tool.setuptools]
 package-dir = {"" = "src"}

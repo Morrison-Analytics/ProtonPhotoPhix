@@ -3,6 +3,7 @@ import sys
 import time
 import traceback
 from importlib.metadata import PackageNotFoundError, version
+from pathlib import Path
 
 from selenium import webdriver
 from selenium.common.exceptions import TimeoutException, WebDriverException
@@ -232,7 +233,7 @@ def log_startup_context(config: DownloaderConfig) -> None:
         "Startup | python=%s | selenium=%s | cwd=%s",
         sys.version.split()[0],
         selenium_version(),
-        config.paths.output_dir,
+        Path.cwd(),
     )
     log.info("Paths | OUTPUT_DIR=%s", config.paths.output_dir.resolve())
     log.info(
