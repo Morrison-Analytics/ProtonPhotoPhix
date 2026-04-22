@@ -1,0 +1,927 @@
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 43: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 43: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 45: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 46: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 43: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 42: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 43: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 43: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 45: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 48: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 46: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 46: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 44: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 44: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 42: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 43: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 43: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 45: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 48: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 46: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 46: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 44: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 44: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 42: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 43: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 43: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 45: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 48: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 46: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 46: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 44: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 44: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 42: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 43: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 43: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 45: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 48: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 46: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 46: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 44: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 44: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 42: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 43: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 43: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 45: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 48: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 46: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 46: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 44: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 44: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 42: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 43: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 43: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 45: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 48: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 46: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 46: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 44: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 44: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 42: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 43: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} \u2192 {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 43: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} -> {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 45: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} -> {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 48: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} -> {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 46: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} -> {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} -> {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} -> {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 46: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} -> {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} -> {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 44: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} -> {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 44: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} -> {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 42: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} -> {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 43: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} -> {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 43: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} -> {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 45: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} -> {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 48: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} -> {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 46: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} -> {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} -> {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} -> {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 46: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} -> {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 47: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} -> {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 60: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 67, in extract_zip
+    log(f"  DONE: {stem} -> {file_count} files")
+  File "C:\Users\mitch\Downloads\ProtonDrivePhotos\unzip_all.py", line 30, in log
+    print(line, flush=True)
+  File "C:\Users\mitch\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 44: character maps to <undefined>
